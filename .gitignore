@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+node_modules/
+dist/
+site/assets/map-data.js
+site/assets/map-base.js
+site/assets/districts/
+site/assets/subdistricts/
+research/datayicai-mcp/charm-2026/city_charm_2026_all_337.json
+research/datayicai-mcp/charm-history/*_337.json
+research/datayicai-mcp/city-stats/*_337.json
